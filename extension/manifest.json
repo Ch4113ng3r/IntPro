@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "IntPro - A Web Intercepting Proxy",
+  "short_name": "IntPro",
+  "version": "1.0.0",
+  "description": "In-browser intercepting proxy: intercept, inspect, modify and replay HTTP(S) traffic without configuring a proxy.",
+  "minimum_chrome_version": "125",
+  "permissions": ["debugger", "tabs", "storage", "offscreen", "sidePanel"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "IntPro",
+    "default_popup": "popup/popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+  },
+  "side_panel": { "default_path": "ui/app.html" },
+  "icons": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'"
+  }
+}

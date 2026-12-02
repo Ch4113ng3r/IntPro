@@ -1,0 +1,5 @@
+.DS_Store
+*.zip
+intpro-project-*.json
+intpro-history-*.json
+intpro-settings.json
